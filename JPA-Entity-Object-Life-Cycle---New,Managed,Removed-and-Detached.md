@@ -1,8 +1,8 @@
+In this article, we will discuss the life cycle of JPA entity objects. Note that during the persistence process an object goes through lifecycle changes.
+
 The life cycle of entity objects consists of four states: New, Managed, Removed and Detached.
 
 In the previous article, we have seen EntityManager - an interface which provides API necessary for managing the lifecycle of an entity. Using methods of javax.persistence.EntityManager, the application handles the relational database records as Java objects. In short, the purpose of the EntityManager is to the relationship between the JPA entity and the underlying data source.
-
-Now, in this article, we will discuss the life cycle of JPA entity objects.
 
 The below diagram illustrates the life cycle of JPA entity objects consists of four states: New, Managed, Removed and Detached.
 
