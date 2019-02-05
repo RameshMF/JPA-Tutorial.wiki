@@ -4,7 +4,7 @@ Hibernate defines and supports the following object states:
 * Detached 
 
 ## Transient
-* An object is transient if it has just been instantiated using the new operator, and it is not associated with a Hibernate Session.
+* An object is transient if it has just been instantiated using the new operator, and it is not associated with a Hibernate Session. For example, here we are creating a Student object using new operator and note that we are not saving student object to a database using Hibernate Session.
 ```java
 Student s1 = new Student("Ramesh", "Fadatare", "rameshfadatare@javaguides.com");
 Student s2 = new Student("John", "Cena", "johncena@javaguides.com");
