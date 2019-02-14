@@ -1,0 +1,1 @@
+SessionFactory is an interface. SessionFactory can be created by providing a Configuration object, which will contain all DB related property details pulled from either hibernate.cfg.xml file or hibernate.properties file. SessionFactory is a factory for Session objects.
